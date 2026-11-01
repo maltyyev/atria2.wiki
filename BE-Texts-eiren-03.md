@@ -1,10 +1,10 @@
-[Галоўная](BE-Home) · [Русский](Texts-eiren-03) · [Беларуская](BE-Texts-eiren-03)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-eiren-03) · [Беларуская](BE-Texts-eiren-03)
 
 # Эйрэн і аўтарскія сцэны — 3/3
 
 [← Усе крыніцы](BE-Sources)
 
-[← Папярэдняя](BE-Texts-eiren-02) · 
+[← Папярэдняя](BE-Texts-eiren-02)
 
 <a id="eiren-expedition-enoxcemetery-text"></a>
 

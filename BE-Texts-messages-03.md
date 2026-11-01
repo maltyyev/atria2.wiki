@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-messages-03) · [Беларуская](BE-Texts-messages-03)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-messages-03) · [Беларуская](BE-Texts-messages-03)
 
 # Назвы і паведамленні — 3/4
 

@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-names-01) · [Беларуская](BE-Texts-names-01)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-names-01) · [Беларуская](BE-Texts-names-01)
 
 # Імёны — 1/2
 

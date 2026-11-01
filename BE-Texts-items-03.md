@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-items-03) · [Беларуская](BE-Texts-items-03)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-items-03) · [Беларуская](BE-Texts-items-03)
 
 # Рэчы — 3/5
 

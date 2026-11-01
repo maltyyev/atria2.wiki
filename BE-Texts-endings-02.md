@@ -1,10 +1,10 @@
-[Галоўная](BE-Home) · [Русский](Texts-endings-02) · [Беларуская](BE-Texts-endings-02)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-endings-02) · [Беларуская](BE-Texts-endings-02)
 
 # Канцоўкі — 2/2
 
 [← Усе крыніцы](BE-Sources)
 
-[← Папярэдняя](BE-Texts-endings-01) · 
+[← Папярэдняя](BE-Texts-endings-01)
 
 <a id="endings-9-017-text"></a>
 

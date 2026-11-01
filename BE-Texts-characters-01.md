@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-characters-01) · [Беларуская](BE-Texts-characters-01)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-characters-01) · [Беларуская](BE-Texts-characters-01)
 
 # Біяграфіі — 1/1
 

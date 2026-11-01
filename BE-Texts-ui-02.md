@@ -1,10 +1,10 @@
-[Галоўная](BE-Home) · [Русский](Texts-ui-02) · [Беларуская](BE-Texts-ui-02)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-ui-02) · [Беларуская](BE-Texts-ui-02)
 
 # Інтэрфейс — 2/2
 
 [← Усе крыніцы](BE-Sources)
 
-[← Папярэдняя](BE-Texts-ui-01) · 
+[← Папярэдняя](BE-Texts-ui-01)
 
 <a id="ui-moves-downback"></a>
 
@@ -502,7 +502,7 @@ Xbox
 
 ## `ui.languages.ru-RU`
 
-Русский
+Расейская
 
 <a id="ui-languages-be-by"></a>
 

@@ -1,10 +1,10 @@
-[Галоўная](BE-Home) · [Русский](Texts-messages-04) · [Беларуская](BE-Texts-messages-04)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-messages-04) · [Беларуская](BE-Texts-messages-04)
 
 # Назвы і паведамленні — 4/4
 
 [← Усе крыніцы](BE-Sources)
 
-[← Папярэдняя](BE-Texts-messages-03) · 
+[← Папярэдняя](BE-Texts-messages-03)
 
 <a id="messages-360"></a>
 

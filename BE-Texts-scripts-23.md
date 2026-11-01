@@ -1,10 +1,10 @@
-[Галоўная](BE-Home) · [Русский](Texts-scripts-23) · [Беларуская](BE-Texts-scripts-23)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-scripts-23) · [Беларуская](BE-Texts-scripts-23)
 
 # Сцэнарныя рэплікі — 23/23
 
 [← Усе крыніцы](BE-Sources)
 
-[← Папярэдняя](BE-Texts-scripts-22) · 
+[← Папярэдняя](BE-Texts-scripts-22)
 
 <a id="scripts-subevent-78179-text"></a>
 

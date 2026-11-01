@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-endings-01) · [Беларуская](BE-Texts-endings-01)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-endings-01) · [Беларуская](BE-Texts-endings-01)
 
 # Канцоўкі — 1/2
 

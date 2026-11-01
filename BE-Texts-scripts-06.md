@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-scripts-06) · [Беларуская](BE-Texts-scripts-06)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-scripts-06) · [Беларуская](BE-Texts-scripts-06)
 
 # Сцэнарныя рэплікі — 6/23
 

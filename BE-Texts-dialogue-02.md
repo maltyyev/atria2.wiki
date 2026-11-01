@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-dialogue-02) · [Беларуская](BE-Texts-dialogue-02)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-dialogue-02) · [Беларуская](BE-Texts-dialogue-02)
 
 # Дыялогі — 2/31
 

@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-quests-03) · [Беларуская](BE-Texts-quests-03)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-quests-03) · [Беларуская](BE-Texts-quests-03)
 
 # Журнал заданняў — 3/6
 

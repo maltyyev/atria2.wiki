@@ -1,10 +1,10 @@
-[Галоўная](BE-Home) · [Русский](Texts-names-02) · [Беларуская](BE-Texts-names-02)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-names-02) · [Беларуская](BE-Texts-names-02)
 
 # Імёны — 2/2
 
 [← Усе крыніцы](BE-Sources)
 
-[← Папярэдняя](BE-Texts-names-01) · 
+[← Папярэдняя](BE-Texts-names-01)
 
 <a id="names-c4778af02a9e48d2f3a589d87bd54f63a6c9912e52f697dfab0f2a10c4df2da8"></a>
 

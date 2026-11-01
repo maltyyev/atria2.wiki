@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-battle-01) · [Беларуская](BE-Texts-battle-01)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-battle-01) · [Беларуская](BE-Texts-battle-01)
 
 # Бой — 1/1
 

@@ -1,10 +1,10 @@
-[Галоўная](BE-Home) · [Русский](Texts-items-05) · [Беларуская](BE-Texts-items-05)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-items-05) · [Беларуская](BE-Texts-items-05)
 
 # Рэчы — 5/5
 
 [← Усе крыніцы](BE-Sources)
 
-[← Папярэдняя](BE-Texts-items-04) · 
+[← Папярэдняя](BE-Texts-items-04)
 
 <a id="questitems-40-description"></a>
 

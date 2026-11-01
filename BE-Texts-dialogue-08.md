@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-dialogue-08) · [Беларуская](BE-Texts-dialogue-08)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-dialogue-08) · [Беларуская](BE-Texts-dialogue-08)
 
 # Дыялогі — 8/31
 

@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-menu-01) · [Беларуская](BE-Texts-menu-01)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-menu-01) · [Беларуская](BE-Texts-menu-01)
 
 # Меню — 1/1
 

@@ -1,1 +1,1 @@
-[Русский](Home) · [Беларуская](BE-Home) · [Источники / Крыніцы](Sources) · Atria II native 0.17.6 · 2026-10-31
+[RU](RU-Home) · [BE](BE-Home) · [Источники](RU-Sources) · [Крыніцы](BE-Sources) · Atria II native 0.17.6 · 2026-11-01

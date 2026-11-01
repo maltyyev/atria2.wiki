@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-credits-01) · [Беларуская](BE-Texts-credits-01)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-credits-01) · [Беларуская](BE-Texts-credits-01)
 
 # Тытры — 1/1
 

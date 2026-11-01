@@ -1,10 +1,10 @@
-[Галоўная](BE-Home) · [Русский](Texts-quests-06) · [Беларуская](BE-Texts-quests-06)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-quests-06) · [Беларуская](BE-Texts-quests-06)
 
 # Журнал заданняў — 6/6
 
 [← Усе крыніцы](BE-Sources)
 
-[← Папярэдняя](BE-Texts-quests-05) · 
+[← Папярэдняя](BE-Texts-quests-05)
 
 <a id="quests-120-heading-1"></a>
 

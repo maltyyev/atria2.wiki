@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-dialogue-13) · [Беларуская](BE-Texts-dialogue-13)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-dialogue-13) · [Беларуская](BE-Texts-dialogue-13)
 
 # Дыялогі — 13/31
 

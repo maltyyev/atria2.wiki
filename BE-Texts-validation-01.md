@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-validation-01) · [Беларуская](BE-Texts-validation-01)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-validation-01) · [Беларуская](BE-Texts-validation-01)
 
 # Дыягностыка — 1/1
 

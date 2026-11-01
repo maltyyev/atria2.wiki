@@ -1,4 +1,4 @@
-[Галоўная](BE-Home) · [Русский](Texts-messages-02) · [Беларуская](BE-Texts-messages-02)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-messages-02) · [Беларуская](BE-Texts-messages-02)
 
 # Назвы і паведамленні — 2/4
 

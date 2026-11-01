@@ -1,10 +1,10 @@
-[Галоўная](BE-Home) · [Русский](Texts-dialogue-31) · [Беларуская](BE-Texts-dialogue-31)
+[Галоўная](BE-Home) · [Расейская](RU-Texts-dialogue-31) · [Беларуская](BE-Texts-dialogue-31)
 
 # Дыялогі — 31/31
 
 [← Усе крыніцы](BE-Sources)
 
-[← Папярэдняя](BE-Texts-dialogue-30) · 
+[← Папярэдняя](BE-Texts-dialogue-30)
 
 <a id="dialogue-3562-text"></a>
 
